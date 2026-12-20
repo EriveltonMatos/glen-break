@@ -1,0 +1,16 @@
+IMAGENS DOS PRÊMIOS
+Coloque aqui uma foto de cada prêmio, com estes nomes exatos:
+
+  premio-01.png  Promo Foil Pikachu ex (Futurista — Day Edition)
+  premio-02.png  Promo Foil Espeon ex (30th Anniversary)
+  premio-03.png  Playmat Exclusivo Espeon & Pikachu
+  premio-04.png  Moeda Metálica Espeon + 6 Dados Contadores
+  premio-05.png  Deck Box Exclusiva Espeon Day
+  premio-06.png  Pacote com 65 Sleeves Temáticos
+  premio-07.png  Caixa Colecionável Rígida da UPC
+  premio-08.png  Fichário Coleção 30 Anos Copag
+  premio-09.png  Triple Pack 30 Anos Copag
+  premio-10.png  Booster Especial Classic Collection (3 cartas)
+
+Dica: imagens quadradas (ex.: 800x800), fundo transparente ou escuro, até ~300 KB cada.
+Quer usar .jpg ou .webp? Troque a extensão na função prizeImage() em src/data/breakData.ts.

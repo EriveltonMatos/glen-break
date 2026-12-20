@@ -1,0 +1,4 @@
+VÍDEOS DAS ABERTURAS
+O jeito mais fácil é postar no YouTube e colar o link em VIDEO_URLS (src/data/breakData.ts).
+Se preferir hospedar o arquivo aqui, coloque o .mp4 nesta pasta (ex.: abertura-07.mp4)
+e use o caminho '/videos/abertura-07.mp4' em VIDEO_URLS. Cuidado: vídeos grandes deixam o site lento.

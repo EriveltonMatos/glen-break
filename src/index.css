@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background: #0b1f14;
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-night font-sans text-white antialiased;
+  overflow-x: clip;
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 3px solid #ffd60a;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Pisca-pisca de Natal (fim da navbar) */
+.garland {
+  height: 18px;
+  background-image:
+    radial-gradient(circle at 10px 11px, #d90429 0 5px, transparent 6px),
+    radial-gradient(circle at 38px 11px, #ffd60a 0 5px, transparent 6px),
+    radial-gradient(circle at 66px 11px, #8fdc57 0 5px, transparent 6px),
+    radial-gradient(circle at 94px 11px, #fff4c2 0 5px, transparent 6px),
+    linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25));
+  background-size: 112px 18px, 112px 18px, 112px 18px, 112px 18px, 100% 1px;
+  background-repeat: repeat-x;
+  background-position: 0 0, 0 0, 0 0, 0 0, 0 4px;
+  filter: drop-shadow(0 0 4px rgba(255, 214, 10, 0.45));
+}
+
+/* Borda "nuvem/neve" entre seções */
+.edge-scallop {
+  height: 22px;
+  background: radial-gradient(circle at 20px 22px, currentColor 0 19px, transparent 20px) 0 0 / 40px 22px repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+  .particles {
+    display: none;
+  }
+}
