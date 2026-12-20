@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { Check, Copy, Send, X } from 'lucide-react';
+import { Send, X } from 'lucide-react';
 import { EVENT_CONFIG } from '../data/breakData';
-import { brl, copyText, pad } from '../lib/utils';
+import { brl, pad } from '../lib/utils';
 import { bigCelebration } from '../lib/fx';
 import { buildOrderMessage, buildWhatsAppUrl } from '../lib/whatsapp';
 
@@ -13,7 +13,6 @@ interface Props {
 export default function ReserveModal({ numbers, onClose }: Props) {
   const [name, setName] = useState('');
   const [error, setError] = useState(false);
-  const [copied, setCopied] = useState(false);
   const total = numbers.length * EVENT_CONFIG.pricePerSlot;
 
   useEffect(() => {
@@ -22,12 +21,6 @@ export default function ReserveModal({ numbers, onClose }: Props) {
     return () => window.removeEventListener('keydown', onKey);
   }, [onClose]);
 
-  const handleCopy = async () => {
-    if (await copyText(EVENT_CONFIG.pixKey)) {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    }
-  };
 
   const handleSend = () => {
     const clean = name.trim();
